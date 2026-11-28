@@ -1,6 +1,6 @@
 # ✨ Awesome Muse AI Skills
 
-> 37 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
+> 39 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
 
 If you run an AI agent (Muse, Claude Code, or any agent that supports skill packs), these are the highest-leverage upgrades you can install. Each one below is **free**, **open-source**, and **verified working** in a real daily-driver setup.
 
@@ -21,6 +21,8 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | [openfilm](https://github.com/openfilm/openfilm) | Turn any coding agent into a video agent: it writes the film as animated web pages (`film.html` + `window.film` `frame(t)` contract), a local Studio editor lets you change anything by hand, then export MP4/GIF/stems or Premiere/Final Cut timelines | `git clone https://github.com/openfilm/openfilm.git` |
 | [ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) | Local-first browser AI video editor + agent skill: CapCut-style multi-track timeline with local AI captions, voiceover, music & repair, reversible declarative edits, deterministic offline export | `git clone https://github.com/MartinDelophy/ai-video-editor.git` |
 | [story-animator](https://github.com/deenukhan/story-animator) | One line → finished narrated 2D animated story film (MP4, 16:9/9:16/4:5): story written by the agent, ElevenLabs narration, every frame drawn in code as SVG in Remotion — no AI image or video generation | `git clone https://github.com/deenukhan/story-animator.git` (skill lives at `skills/story-animator/`) |
+| [open-creator](https://github.com/krillinai/OpenCreator) (~14k ⭐) | Translate + dub any video into 120+ languages (Whisper transcription, bilingual SRT, TTS dubbing), render 9:16 vertical or 16:9 horizontal versions, generate covers — 7 skills driving the KrillinAI Go CLI (needs Go + pnpm build and LLM/TTS provider keys) | `git clone https://github.com/krillinai/OpenCreator.git` (skills live at `skills/`, install as `custom-skills/open-creator/`) |
+| local-dub 🛠️ *local* | Dub a finished video into another language using only local, keyless voices — per-line VoiceStudio TTS (Aria / Grounded Cup), slot-fit timing checks, ffmpeg mix + mux, loudness-verified to −16 LUFS, no API keys or cloud TTS | local workflow skill — no public repo yet |
 | media-revision-delivery 🛠️ *local* | Delivery discipline for revised media: versioned filenames, numeric loudness verification, verify-the-exact-file before shipping — no stale-cache or clipping surprises | local workflow skill — no public repo yet |
 | [pink-spotify-clip-lyrics](https://aanshai.vercel.app/skills) 🛠️ *custom* | Poetic 16:9 lyric video in the pink Spotify-card style: tilted pink lyrics card, motion graphics per line, emotional clips softly behind the words, word-timed to the voice | custom skill, no public upstream yet — adapted from @aansh.ai's free skills page |
 | [night-glow-lyrics](https://aanshai.vercel.app/skills) 🛠️ *custom* | Night-blue glowing emotional lyric video: glowing white serif lyrics over dreamy clips, styles that shift with the music, last line dissolving into light | custom skill, no public upstream yet — adapted from @aansh.ai's free skills page |
@@ -140,6 +142,8 @@ git clone https://github.com/heygen-com/hyperframes.git
 | Vague build request | Agent builds the wrong thing from fuzzy instructions | Clarifying-question loop + spec pipeline before any code exists |
 | Launch / explainer video | Paying for motion design or fighting After Effects | Agent writes it as web pages, you edit it in Studio, render MP4 |
 | Reel / cut from raw footage | Timeline fiddling for hours | Agent makes reversible edits on a real multi-track timeline, AI captions + voiceover local |
+| Video for a non-Hindi audience | Re-record everything or skip those viewers | Translate + dub into 120+ languages, bilingual subtitles, 9:16 render from the same video |
+| Dubbing with no API keys | Keyed cloud TTS or a blocked Edge TTS stage | Local keyless dub — per-line VoiceStudio voices, slot-fit timing, ffmpeg mix, loudness-verified to −16 LUFS |
 | Security review of a build | Grep-and-hope, findings with no evidence trail | Agent runs a 6-phase audit — coverage ledger, isolated hunters, each finding adversarially verified before it lands in the report |
 | Code review | Nitpicks and vague worries | Senior-dev review ritual: Must/Should/Nice-to-have findings, each with the problem, the smallest fix, and what happens if you skip it — plus lean cuts that delete code |
 | Running agents on real work | Giving agents your whole filesystem and API keys, hoping nothing leaks | Each agent runs in a kernel-enforced sandbox with declared policies — credentials injected only for approved endpoints |
