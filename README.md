@@ -1,6 +1,6 @@
 # ✨ Awesome Muse AI Skills
 
-> 52 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
+> 53 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
 
 If you run an AI agent (Muse, Claude Code, or any agent that supports skill packs), these are the highest-leverage upgrades you can install. Each one below is **free**, **open-source**, and **verified working** in a real daily-driver setup.
 
@@ -106,6 +106,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | Skill | What it does for you | Install |
 |---|---|---|
 | social_publishing_studio_uploads 🛠️ *local* | Corrects browser-based YouTube Studio uploads when the file picker stalls or approval is pending: one bounded retry, then a Content-tab recheck and a manual handoff package instead of blind retries or duplicate uploads | local workflow skill — no public repo yet (amends the social-publishing skill) |
+| verified_delivery_reporting 🛠️ *local* | Verify delivery before reporting success: confirms the publish schedule is enabled with its next run, the exact file is in place, and the live post or authoritative send record matches entry-by-entry — so a built file or a worker claim is never announced as delivered | local workflow skill — no public repo yet |
 
 > 🛠️ **ai-video-director** is a custom skill built for this setup (no public upstream yet) — included here as a pattern you can adapt: directing + producing AI video with phone apps as the generation backend.
 
@@ -165,6 +166,7 @@ git clone https://github.com/heygen-com/hyperframes.git
 | Client / platform outreach drafts | Drafts that accidentally reveal an AI is operating the account | Every message written first-person as you with a pre-send identity check — platform automation rules respected before disclosing how work was done |
 | Multi-employer application sweep | Juggling employers, losing track of who was applied where, re-applying blind | One employer at a time, each outcome checkpointed before moving on — user-only blocks named, duplicates checked before any re-apply |
 | Stalled YouTube Studio upload | Reopening, reclicking and retrying the same file picker, risking a duplicate upload | One bounded retry, then a Content-tab recheck for an existing video/draft and a ready manual-upload package with its exact metadata |
+| Announcing a scheduled post or a sent batch | "Built" reported as "posted", worker summaries repeated as sent — schedules sit switched off, batches silently short | Schedule enabled + next run and file in place checked, live post / send record read back entry-by-entry; missing or bounced items named before anything is called sent |
 | Science explainer Short | Animating every scene by hand, or settling for a static slideshow with a voiceover | One prompt → 45–80 s flat-vector science Short, every fact sourced first, free local voice, 1080×1920 master |
 | Riddle / puzzle Short | Writing a riddle and hoping it has exactly one answer, then animating it by hand | Agent invents a riddle, proves with code it has exactly one answer, animates it with public-domain characters and a countdown reveal |
 | Loopable reel | Reels that end with a dead stop | 7-second loops where the last frame flows into the first, so they replay forever |
