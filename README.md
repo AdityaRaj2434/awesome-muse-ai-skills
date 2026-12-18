@@ -87,6 +87,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | Skill | What it does for you | Install |
 |---|---|---|
 | [ai-job-search](https://github.com/MadsLorentzen/ai-job-search) (~50k ⭐) | Automate the job hunt: portal scraping, fit-ranked shortlists, tailored CVs & cover letters, interview prep, outcome tracking | `git clone https://github.com/MadsLorentzen/ai-job-search.git` |
+| [aplai](https://github.com/knat01/aplai-free-job-agent) | Free job-application skill for Meta Muse (apl.ai): finds live direct ATS roles, tailors verified PDFs from confirmed facts only, pauses for explicit human approval, submits real forms, and sends Gmail receipts | `git clone https://github.com/knat01/aplai-free-job-agent.git` (or copy prompt from https://apl.ai) |
 | apply_sweep_checkpointing 🛠️ *local* | Work a multi-employer application sweep one employer at a time: finish each employer's outcome and checkpoint it (fields filled, result, blocker) before opening the next — stop cleanly on user-only blocks, never re-apply blind | local workflow skill — no public repo yet |
 
 ### ✍️ Writing
