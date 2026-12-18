@@ -1,6 +1,6 @@
 # ✨ Awesome Muse AI Skills
 
-> 53 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
+> 54 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
 
 If you run an AI agent (Muse, Claude Code, or any agent that supports skill packs), these are the highest-leverage upgrades you can install. Each one below is **free**, **open-source**, and **verified working** in a real daily-driver setup.
 
@@ -22,6 +22,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | [ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) | Local-first browser AI video editor + agent skill: CapCut-style multi-track timeline with local AI captions, voiceover, music & repair, reversible declarative edits, deterministic offline export | `git clone https://github.com/MartinDelophy/ai-video-editor.git` |
 | [story-animator](https://github.com/deenukhan/story-animator) | One line → finished narrated 2D animated story film (MP4, 16:9/9:16/4:5): story written by the agent, ElevenLabs narration, every frame drawn in code as SVG in Remotion — no AI image or video generation | `git clone https://github.com/deenukhan/story-animator.git` (skill lives at `skills/story-animator/`) |
 | [science-shorts-studio](https://theoardley.orderly-oak.workers.dev/) | 45–80 s animated science Short in the flat-vector explainer style: every fact sourced first, scenes drawn in SVG and rendered frame-by-frame in headless Chrome on the CPU, free local voice-over, synthesized music, 1080×1920 master + 7:8 X cut | Free from [Theo Ardley's skills page](https://theoardley.orderly-oak.workers.dev/) (follow-gated; install as `custom-skills/science-shorts-studio/`) |
+| 3d-science-shorts 🛠️ *uploaded* | Vertical science explainers two ways: illustrated living stills with local motion effects (steam/waves/lava) + word-timed English captions, or a fully local procedural three.js renderer (30 scene blocks, headless Chrome, Kokoro TTS) — no image API key needed | uploaded by Aditya 2026-12-18 (MIT kit), install as `custom-skills/3d-science-shorts/` |
 | [riddle-studio](https://theoardley.orderly-oak.workers.dev/) | 45–60 s animated riddle Short in a painted storybook style: invents a brand-new logic riddle, proves with code it has exactly one answer, animates it with public-domain characters, countdown + step-by-step reveal | Free from [Theo Ardley's skills page](https://theoardley.orderly-oak.workers.dev/) (follow-gated; install as `custom-skills/riddle-studio/`) |
 | [story-video-studio](https://theoardley.orderly-oak.workers.dev/) | Second-person survival thriller with stickmen in 3D sets — 60–90 s vertical Shorts with a twist ending people argue about in the comments | Free from [Theo Ardley's skills page](https://theoardley.orderly-oak.workers.dev/) (follow-gated; install as `custom-skills/story-video-studio/`) |
 | [stickman-whatif-studio](https://theoardley.orderly-oak.workers.dev/) | Stick-figure history Shorts: flat cartoon people in 3D sets, 55–66 s, one true story told fast | Free from [Theo Ardley's skills page](https://theoardley.orderly-oak.workers.dev/) (follow-gated; install as `custom-skills/stickman-whatif-studio/`) |
@@ -184,3 +185,4 @@ MIT — do whatever you want with this list.
 
 ---
 *Curated from a real daily-driver Muse AI setup. If it helped you, a ⭐ is the cheapest thank-you there is.*
+| Science explainer Short | Static slides or paid AI video clips | Living stills / local 3D scene code → word-timed narrated MP4, fully offline |
