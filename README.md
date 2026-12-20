@@ -1,6 +1,6 @@
 # ✨ Awesome Muse AI Skills
 
-> 54 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
+> 56 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
 
 If you run an AI agent (Muse, Claude Code, or any agent that supports skill packs), these are the highest-leverage upgrades you can install. Each one below is **free**, **open-source**, and **verified working** in a real daily-driver setup.
 
@@ -48,6 +48,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | Skill | What it does for you | Install |
 |---|---|---|
 | [voicestudio](https://github.com/debpalash/VoiceStudio) | Voice cloning & design, video dubbing, dictation, transcription, audiobooks (646 languages) via local backend | `git clone https://github.com/debpalash/VoiceStudio.git` |
+| [gemini-live-api-dev](https://github.com/google-gemini/gemini-skills) | Official Google skill for real-time bidirectional audio/video apps on the Gemini Live API — Live Interactions (WebRTC/WebSocket), ephemeral auth tokens, VAD, async tools, live translation & transcription, legacy-model migration (Apache-2.0) | `git clone https://github.com/google-gemini/gemini-skills.git` (skill lives at `skills/gemini-live-api-dev/`) |
 
 ### 🌐 Web, 3D & Diagrams
 
@@ -108,6 +109,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 |---|---|---|
 | social_publishing_studio_uploads 🛠️ *local* | Corrects browser-based YouTube Studio uploads when the file picker stalls or approval is pending: one bounded retry, then a Content-tab recheck and a manual handoff package instead of blind retries or duplicate uploads | local workflow skill — no public repo yet (amends the social-publishing skill) |
 | verified_delivery_reporting 🛠️ *local* | Verify delivery before reporting success: confirms the publish schedule is enabled with its next run, the exact file is in place, and the live post or authoritative send record matches entry-by-entry — so a built file or a worker claim is never announced as delivered | local workflow skill — no public repo yet |
+| messaging_delegated_full_permission 🛠️ *local* | Delegated messaging under an explicit full-permission grant: confirm the terms (person, channel, goal, price cap, closing) once, then send routine in-terms replies and follow-ups without re-asking — questions reserved for a genuine change like a counter above the cap | local workflow skill — no public repo yet (amends the messaging skill) |
 
 > 🛠️ **ai-video-director** is a custom skill built for this setup (no public upstream yet) — included here as a pattern you can adapt: directing + producing AI video with phone apps as the generation backend.
 
@@ -172,6 +174,8 @@ git clone https://github.com/heygen-com/hyperframes.git
 | Riddle / puzzle Short | Writing a riddle and hoping it has exactly one answer, then animating it by hand | Agent invents a riddle, proves with code it has exactly one answer, animates it with public-domain characters and a countdown reveal |
 | Loopable reel | Reels that end with a dead stop | 7-second loops where the last frame flows into the first, so they replay forever |
 | Video titles | Titles guessed from gut feel | 3 title formulas that got new channels millions of views |
+| Real-time voice assistant | Stitching WebSocket audio, auth and reconnection from scattered docs | Official Gemini Live skill — WebRTC/WebSocket patterns, ephemeral tokens, VAD and tool calling done right |
+| Delegated negotiation | Agent asks permission before every routine reply, slowing the deal | Terms confirmed once under a full-permission grant; routine in-terms messages go out, only genuine changes come back to you |
 
 ---
 
