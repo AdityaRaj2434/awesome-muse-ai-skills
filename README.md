@@ -1,6 +1,6 @@
 # ✨ Awesome Muse AI Skills
 
-> 56 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
+> 64 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
 
 If you run an AI agent (Muse, Claude Code, or any agent that supports skill packs), these are the highest-leverage upgrades you can install. Each one below is **free**, **open-source**, and **verified working** in a real daily-driver setup.
 
@@ -61,6 +61,8 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | 45 diagram types — architecture, sequence, ER models, flowcharts, Sankey, Wardley maps — as polished, branded HTML/SVG/PNG | `git clone https://github.com/cathrynlavery/diagram-design.git` |
 | [emilkowalski-skills](https://github.com/emilkowalski/skills) | 15 design-engineering skills by Emil Kowalski — UI polish, animation craft, prototyping, and the invisible details that make software feel right instead of generic | `npx skills@latest add emilkowalski/skills` |
 | [anatomy-isometric](https://github.com/wheresryan22/anatomy) | Explains a technical idea by *building* it as a working isometric machine in SVG/WebGL — dial gauges, plotters, arcade cabinets — every number from a live model | `git clone https://github.com/wheresryan22/anatomy.git` (installs into `custom-skills/anatomy-isometric/`) |
+| [add-kage-landing-page](https://threeui.com/landing-pages/kage.html) 🛠️ *custom* | Build the Kage temple landing page from its verified authored source — full HTML + DOM/CSS + Three.js renderer, interactions and assets, hash-checked byte-for-byte instead of reconstructing the visual from screenshots | custom skill, no public upstream yet — source pattern from ThreeUI (MIT) |
+| web-asset-generator 🛠️ *custom* | Favicons, app icons and OG/social images done to spec: SVG + ICO/PNG sizes, apple-touch and maskable manifest icons, adaptive Android icon layers, 1200×630 OG image legible at thumbnail size — exported from a vector master, dimensions verified | custom skill, no public upstream yet — adapt the pattern |
 
 ### 💻 Engineering
 
@@ -76,6 +78,10 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | [ponytail](https://github.com/DietrichGebert/ponytail) (~174k ⭐) | Lazy senior-dev mode for any coding task: the smallest change that fully solves it — YAGNI, reuse before inventing, never cut validation/security/error handling, plus `/ponytail-review` and `/ponytail-audit` rituals | `git clone https://github.com/DietrichGebert/ponytail.git` |
 | [openshell](https://github.com/NVIDIA/OpenShell) (~19k ⭐) | Safe private runtime for autonomous agents: kernel-enforced sandboxes, declared file/syscall/network policies, credential brokering, formally verified policy changes — plus agent skills for CLI, policy authoring & debugging | `git clone https://github.com/NVIDIA/OpenShell.git` |
 | [graphify](https://github.com/Graphify-Labs/graphify) (~135k ⭐) | Turn any codebase into a queryable knowledge graph: local deterministic AST parsing, every edge tagged EXTRACTED or INFERRED, no vector store, 0 LLM credits for code maps — ask questions instead of grepping | `git clone https://github.com/Graphify-Labs/graphify.git` (CLI: `uv tool install graphifyy`) |
+| spec-driven-coding 🛠️ *custom* | Spec-first coding workflow: one-page checkable spec → small verifiable steps → build the smallest slice → test like a senior → debug from evidence → ship gate with honest UNVERIFIED labels | custom skill, no public upstream yet — adapt the pattern |
+| differential-security-review 🛠️ *custom* | Security-check every code change, not just the whole codebase: trust boundaries, sharp edges, insecure defaults, secrets, variant analysis for sibling bugs, and a false-positive check before any finding is reported | custom skill, no public upstream yet — adapt the pattern |
+| supply-chain-risk-auditor 🛠️ *custom* | Flag risky npm/PyPI/Gradle packages and external skills *before* installing: typosquat and publisher checks, install-script inspection, known-CVE lookup, pinned versions with lockfiles, safety scan before first run | custom skill, no public upstream yet — adapt the pattern |
+| device_build_delivery_gate 🛠️ *local* | Gate phone/device app builds on the real user journey: written checklist from the user's exact first actions, each item proven two different ways, baseline regressions checked, and anything the build environment cannot prove labelled UNVERIFIED in the delivery message | local workflow skill — no public repo yet |
 
 ### 🌍 Research & Internet
 
@@ -96,6 +102,13 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 |---|---|---|
 | [humanizer](https://github.com/blader/humanizer) | Rewrites AI-sounding prose so it reads human — kills the tells (no "delve", no not-X-but-Y contrasts) | `git clone https://github.com/blader/humanizer.git` |
 | outward_identity_discipline 🛠️ *local* | Every outward message goes out in first person as *you* — no mention of any assistant, agent, or AI — with a pre-send identity check and a platform-automation-rules check before disclosing how the work was done | local workflow skill — no public repo yet |
+
+### 📣 Marketing & Growth
+
+| Skill | What it does for you | Install |
+|---|---|---|
+| copywriting-conversion 🛠️ *custom* | Landing-page and pitch copy that converts: concrete-outcome hook headline, problem → solution with real proof, clear offer, objection-handling FAQ, one specific CTA per section — honest claims only, no fake scarcity | custom skill, no public upstream yet — adapt the pattern |
+| seo-audit-ai-seo 🛠️ *custom* | SEO audit with a fix-first plan plus AI-search citation readiness: indexability, on-page structure, Core Web Vitals, truthful structured data, local-listing consistency, and clear factual answers AI search can cite — no ranking promises | custom skill, no public upstream yet — adapt the pattern |
 
 ### 🤖 Multi-Agent Orchestration
 
@@ -176,6 +189,11 @@ git clone https://github.com/heygen-com/hyperframes.git
 | Video titles | Titles guessed from gut feel | 3 title formulas that got new channels millions of views |
 | Real-time voice assistant | Stitching WebSocket audio, auth and reconnection from scattered docs | Official Gemini Live skill — WebRTC/WebSocket patterns, ephemeral tokens, VAD and tool calling done right |
 | Delegated negotiation | Agent asks permission before every routine reply, slowing the deal | Terms confirmed once under a full-permission grant; routine in-terms messages go out, only genuine changes come back to you |
+| Shipping a phone app build | "Tests pass" — then it breaks on the real device's lock screen, app chooser or first voice command | Written user-journey checklist, each item proven two ways, baseline checked, unprovable items labelled UNVERIFIED before delivery |
+| Reviewing a code change for security | Full-codebase audit once in a while; risky diffs slip through between audits | Every diff checked for trust boundaries, sharp edges, insecure defaults and secrets — sibling bugs hunted, false positives weeded out |
+| Installing a new package or skill | `npm install` and hope the maintainer is honest | Identity, install scripts, CVEs and licence checked first; versions pinned, decision logged |
+| Landing-page copy | Hype headlines, vague offers, five competing CTAs | Concrete outcome, real proof, objection FAQ, one specific CTA per section |
+| Getting found on Google + AI search | Keyword stuffing and ranking promises | Fix-first SEO audit plus citation-ready answers, schema and entity consistency |
 
 ---
 
