@@ -1,6 +1,6 @@
 # ✨ Awesome Muse AI Skills
 
-> 64 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
+> 65 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
 
 If you run an AI agent (Muse, Claude Code, or any agent that supports skill packs), these are the highest-leverage upgrades you can install. Each one below is **free**, **open-source**, and **verified working** in a real daily-driver setup.
 
@@ -63,6 +63,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | [anatomy-isometric](https://github.com/wheresryan22/anatomy) | Explains a technical idea by *building* it as a working isometric machine in SVG/WebGL — dial gauges, plotters, arcade cabinets — every number from a live model | `git clone https://github.com/wheresryan22/anatomy.git` (installs into `custom-skills/anatomy-isometric/`) |
 | [add-kage-landing-page](https://threeui.com/landing-pages/kage.html) 🛠️ *custom* | Build the Kage temple landing page from its verified authored source — full HTML + DOM/CSS + Three.js renderer, interactions and assets, hash-checked byte-for-byte instead of reconstructing the visual from screenshots | custom skill, no public upstream yet — source pattern from ThreeUI (MIT) |
 | web-asset-generator 🛠️ *custom* | Favicons, app icons and OG/social images done to spec: SVG + ICO/PNG sizes, apple-touch and maskable manifest icons, adaptive Android icon layers, 1200×630 OG image legible at thumbnail size — exported from a vector master, dimensions verified | custom skill, no public upstream yet — adapt the pattern |
+| project_visual_identity 🛠️ *local* | Give every website, dashboard or portfolio its own visual identity: palette, typeface and layout chosen from the project itself — never a component library's house style or the last project's look — with a banned-colour list and a side-by-side check against your recent projects before presenting | local workflow skill — no public repo yet |
 
 ### 💻 Engineering
 
@@ -194,6 +195,7 @@ git clone https://github.com/heygen-com/hyperframes.git
 | Installing a new package or skill | `npm install` and hope the maintainer is honest | Identity, install scripts, CVEs and licence checked first; versions pinned, decision logged |
 | Landing-page copy | Hype headlines, vague offers, five competing CTAs | Concrete outcome, real proof, objection FAQ, one specific CTA per section |
 | Getting found on Google + AI search | Keyword stuffing and ranking promises | Fix-first SEO audit plus citation-ready answers, schema and entity consistency |
+| Second project, same look | Every site ships in the component library's house palette — or a repeat of your last project's colours | Identity named from the project first (palette, typeface, layout, banned list), exact component code recoloured to match, result checked side by side against recent projects |
 
 ---
 
