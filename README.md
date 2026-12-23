@@ -13,6 +13,9 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 
 Don't install 58 skills. Install the row for your role; add from the full catalog only when a real task needs it. (Two more — `voicestudio` and `threeui` — join this list once their pending fixes land; see catalog.)
 
+> 🛠️ Skills marked *custom* or *local* have no public install — they were built for this setup. Each one has a **📋 copy-paste prompt** in the full catalog below: paste it into your own AI assistant (Muse, ChatGPT, Claude…) and it will recreate an equivalent skill for you. Fill in the `[bracketed]` bits with your details.
+
+
 ### 🧰 Core — every agent setup
 
 | Skill | Why | Install |
@@ -43,6 +46,33 @@ Don't install 58 skills. Install the row for your role; add from the full catalo
 | differential-security-review 🛠️ *custom* | Security-check every diff, not just the codebase | custom skill — adapt the pattern |
 | [prompt-motion-web-design](https://prompt-motion.com) 🛠️ *custom* | Motion-first website design upgrades, no generic templates | custom skill — patterns from prompt-motion.com |
 | project_visual_identity 🛠️ *local* | Every project gets its own palette/type/layout identity | local workflow skill — no public repo yet |
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>prompt-motion-web-design</code> with your own AI</summary>
+
+```text
+Create a skill called prompt-motion-web-design for upgrading my website/landing page design with motion, so it never looks like a generic template. For each job, first write a five-section motion brief: inputs (brand, audience, content), direction (one signature moment the page builds toward), structure (sections and camera/scroll moves, named specifically — dolly, orbit, rise, dive), build rules (one typeface, at most 3 colours, springs/physics easing instead of linear tweens, one continuous speed curve per glide), and gotchas. Then build it, screenshot frames at each beat, and check motion, focus and text legibility before presenting. Guardrails: borrow motion structure and craft only — never another creator's brand, copy or assets; state honestly if a reference effect needs tools I do not have.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>web-asset-generator</code> with your own AI</summary>
+
+```text
+Create a skill called web-asset-generator that produces favicons, app icons and social images to spec for [your site/app]. Inputs: brand mark/logo, brand colours and fonts, site/app name. Deliverables: favicon as SVG plus ICO/PNG at 16/32/48, apple-touch-icon 180x180, manifest icons 192/512 including a maskable variant; Android adaptive icon foreground/background layers plus 512x512 store listing icon if it is an app; OG/social image 1200x630 with the title readable at thumbnail size and safe margins. Rules: export everything from one vector master and keep the source file; check legibility at 16px and in dark/light mode; verify every file opens, dimensions are exact, and HTML/manifest references point at the right files; report all paths.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>project_visual_identity</code> with your own AI</summary>
+
+```text
+Create a skill called project-visual-identity: every website, dashboard or portfolio I build gets its own visual identity chosen from the project itself. Before building, name the direction in the brief — palette, typeface, layout idea, and a banned list (colours/looks to avoid) — derived from what the project is and who it serves. Check my recent projects first so the new one does not repeat the last project's colours or layout. Component libraries and templates are sources of structure/code only, never of palette: reuse exact code if useful, then recolour and retype it to the project's direction. Before presenting, search the build for banned/source-library colours, compare side by side with my most recent project, and state the chosen direction in one line.
+```
+</details>
+
 
 ### 💼 Job hunter / freelancer
 
@@ -85,6 +115,33 @@ Everything below is installed locally in the setup this list is curated from. �
 | [open-creator](https://github.com/krillinai/OpenCreator) (~14k ⭐) | ⚠️ *deprecated/legacy — overlaps local-dub + voicestudio; external dependency.* Translate + dub any video into 120+ languages (Whisper transcription, bilingual SRT, TTS dubbing), render 9:16 vertical or 16:9 horizontal versions, generate covers — 7 skills driving the KrillinAI Go CLI (needs Go + pnpm build and LLM/TTS provider keys) | `git clone https://github.com/krillinai/OpenCreator.git` (skills live at `skills/`, install as `custom-skills/open-creator/`) |
 | local-dub 🛠️ *local* | Dub a finished video into another language using only local, keyless voices — per-line VoiceStudio TTS (Aria / Grounded Cup), slot-fit timing checks, ffmpeg mix + mux, loudness-verified to −16 LUFS, no API keys or cloud TTS | local workflow skill — no public repo yet |
 | media-revision-delivery 🛠️ *local* | Delivery discipline for revised media: versioned filenames, numeric loudness verification, verify-the-exact-file before shipping — no stale-cache or clipping surprises | local workflow skill — no public repo yet |
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>ai-video-director</code> with your own AI</summary>
+
+```text
+Create a skill called ai-video-director that directs and produces cinematic AI video for [your channel/project]. Inputs: concept, duration, aspect ratio, characters, and which generation backend I actually have (phone AI-video app, local GPU/ComfyUI, or cloud notebook) — never assume a backend or promise renders I cannot run. Workflow: write a shot list; for each shot write a layered prompt (subject, action, setting, camera move using real terms like dolly-in/orbit/whip-pan, lens, lighting, style) plus a negative prompt and fixed seed for character consistency; generate cheap drafts first, approve, then final renders; assemble with captions and branding; log every generation (prompt, settings, what worked/failed). Output: finished MP4 plus the shot list and generation log. Guardrails: never copy another creator's characters, brand or footage; label anything unverified honestly.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>local-dub</code> with your own AI</summary>
+
+```text
+Create a skill called local-dub that dubs my finished video into [target language] using only local, keyless text-to-speech plus ffmpeg — no cloud TTS or API keys. Inputs: video file, timed script or subtitles, target language, and my chosen local voice. Workflow: translate/adapt each line to fit its time slot (shorten rather than speed up unnaturally); synthesize one audio file per line, sequentially; measure every line's duration and re-do any line that overruns its slot; delay each line to its slot start, mix, normalize loudness to about -16 LUFS with true peak under -2 dB; mux with the original video stream copied. Never mix over the original narration track. Verify duration, resolution and loudness numerically before delivering, and report the numbers.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>media_revision_delivery</code> with your own AI</summary>
+
+```text
+Create a skill called media-revision-delivery for shipping revised videos/audio without cache or mastering mistakes. Rules: every revision gets a new versioned filename (never overwrite the delivered file) and I name the exact file in my delivery message. Measure loudness numerically (integrated LUFS + true peak) before delivering; fix quiet or clipping masters by rebuilding from clean source tracks, never by boosting a mastered file. Extract stills from the exact delivery file at each beat and inspect them: visuals must literally match what the narration names (objects and counts), exactly one subtitle block unless the design says otherwise, text centred and clear of platform UI zones, and the final 3-5 seconds checked on their own. Classify motion honestly — never present stills-with-narration as animation.
+```
+</details>
+
 > 🎵 **Lyric-video family (legacy variants):** the four rows below are one skill family with different look presets — pink Spotify card, night-glow, red rap, glass-to-neon. They are being merged into a single parameterized lyric-video skill; treat them as look presets, not four separate installs.
 
 | [pink-spotify-clip-lyrics](https://aanshai.vercel.app/skills) 🛠️ *custom* | ⚠️ *legacy look preset (see lyric family note above).* Poetic 16:9 lyric video in the pink Spotify-card style: tilted pink lyrics card, motion graphics per line, emotional clips softly behind the words, word-timed to the voice | custom skill, no public upstream yet — adapted from @aansh.ai's free skills page |
@@ -100,6 +157,15 @@ Everything below is installed locally in the setup this list is curated from. �
 | [gemini-live-api-dev](https://github.com/google-gemini/gemini-skills) | Official Google skill for real-time bidirectional audio/video apps on the Gemini Live API — Live Interactions (WebRTC/WebSocket), ephemeral auth tokens, VAD, async tools, live translation & transcription, legacy-model migration (Apache-2.0) | `git clone https://github.com/google-gemini/gemini-skills.git` (skill lives at `skills/gemini-live-api-dev/`) |
 | phone-call 🛠️ *custom* | Place a real phone call in India and bring back what they said: an AI voice agent dials, asks up to five short questions in Hindi or English, and returns a summary, answers and full transcript — paid stack or open-source stack (local LLM/STT/TTS + self-hosted LiveKit) | custom skill, no public upstream yet — adapt the pattern |
 
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>phone-call</code> with your own AI</summary>
+
+```text
+Create a skill called phone-call that places a real phone call for me in [your country] and reports back what was said. Setup: a voice-agent stack I control (paid provider or open-source local LLM/STT/TTS + self-hosted calling), with the API URL and key kept in environment variables or a secret store — never in chat or files. Before dialing: get the number from my contacts or ask me, pick one language for the whole call, write 1-5 short spoken questions (yes/no first when later questions depend on it), show me who will be called and the exact questions, and dial only after my clear yes. Output: call status, a short summary, the answer to each question, and the full transcript. Never invent answers the person did not give.
+```
+</details>
+
+
 ### 🌐 Web, 3D & Diagrams
 
 | Skill | What it does for you | Install |
@@ -113,6 +179,33 @@ Everything below is installed locally in the setup this list is curated from. �
 | [add-kage-landing-page](https://threeui.com/landing-pages/kage.html) 🛠️ *custom* | ⚠️ *deprecated/legacy — single-project recipe, not a general skill.* Build the Kage temple landing page from its verified authored source — full HTML + DOM/CSS + Three.js renderer, interactions and assets, hash-checked byte-for-byte instead of reconstructing the visual from screenshots | custom skill, no public upstream yet — source pattern from ThreeUI (MIT) |
 | web-asset-generator 🛠️ *custom* | Favicons, app icons and OG/social images done to spec: SVG + ICO/PNG sizes, apple-touch and maskable manifest icons, adaptive Android icon layers, 1200×630 OG image legible at thumbnail size — exported from a vector master, dimensions verified | custom skill, no public upstream yet — adapt the pattern |
 | project_visual_identity 🛠️ *local* | Give every website, dashboard or portfolio its own visual identity: palette, typeface and layout chosen from the project itself — never a component library's house style or the last project's look — with a banned-colour list and a side-by-side check against your recent projects before presenting | local workflow skill — no public repo yet |
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>prompt-motion-web-design</code> with your own AI</summary>
+
+```text
+Create a skill called prompt-motion-web-design for upgrading my website/landing page design with motion, so it never looks like a generic template. For each job, first write a five-section motion brief: inputs (brand, audience, content), direction (one signature moment the page builds toward), structure (sections and camera/scroll moves, named specifically — dolly, orbit, rise, dive), build rules (one typeface, at most 3 colours, springs/physics easing instead of linear tweens, one continuous speed curve per glide), and gotchas. Then build it, screenshot frames at each beat, and check motion, focus and text legibility before presenting. Guardrails: borrow motion structure and craft only — never another creator's brand, copy or assets; state honestly if a reference effect needs tools I do not have.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>web-asset-generator</code> with your own AI</summary>
+
+```text
+Create a skill called web-asset-generator that produces favicons, app icons and social images to spec for [your site/app]. Inputs: brand mark/logo, brand colours and fonts, site/app name. Deliverables: favicon as SVG plus ICO/PNG at 16/32/48, apple-touch-icon 180x180, manifest icons 192/512 including a maskable variant; Android adaptive icon foreground/background layers plus 512x512 store listing icon if it is an app; OG/social image 1200x630 with the title readable at thumbnail size and safe margins. Rules: export everything from one vector master and keep the source file; check legibility at 16px and in dark/light mode; verify every file opens, dimensions are exact, and HTML/manifest references point at the right files; report all paths.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>project_visual_identity</code> with your own AI</summary>
+
+```text
+Create a skill called project-visual-identity: every website, dashboard or portfolio I build gets its own visual identity chosen from the project itself. Before building, name the direction in the brief — palette, typeface, layout idea, and a banned list (colours/looks to avoid) — derived from what the project is and who it serves. Check my recent projects first so the new one does not repeat the last project's colours or layout. Component libraries and templates are sources of structure/code only, never of palette: reuse exact code if useful, then recolour and retype it to the project's direction. Before presenting, search the build for banned/source-library colours, compare side by side with my most recent project, and state the chosen direction in one line.
+```
+</details>
+
 
 ### 💻 Engineering
 
@@ -129,6 +222,51 @@ Everything below is installed locally in the setup this list is curated from. �
 | device_build_delivery_gate 🛠️ *local* | Gate phone/device app builds on the real user journey: written checklist from the user's exact first actions, each item proven two different ways, baseline regressions checked, and anything the build environment cannot prove labelled UNVERIFIED in the delivery message | local workflow skill — no public repo yet |
 | skill_shootout_evaluation 🛠️ *local* | Compare a new skill or engine against the installed one peak-vs-peak on the same 2–3 briefs (typical, harder/edge, real-work model), scored on quality, correctness, speed, resources, cost, reliability and editability — install only a clear winner, retire the loser only with the user's confirmation | local workflow skill — no public repo yet |
 
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>spec-driven-coding</code> with your own AI</summary>
+
+```text
+Create a skill called spec-driven-coding, a spec-first workflow I use before building any feature. Steps: (1) Spec first — one page: goal, user journey, inputs/outputs, edge cases, non-goals, acceptance tests; no code until the spec is checkable. (2) Plan — small verifiable steps, each naming its test/proof; log architecture and security decisions. (3) Build the smallest slice that passes one acceptance test; park extras in non-goals. (4) Test like a senior — unit tests for logic, journey simulation for UI, regression check against the last working version; verify twice by different methods and label anything unproven UNVERIFIED. (5) Debug from evidence — reproduce first, one hypothesis at a time, fix root cause, re-run the whole checklist. Ship gate: acceptance tests pass, limitations listed, never claim a pass I did not check.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>differential-security-review</code> with your own AI</summary>
+
+```text
+Create a skill called differential-security-review that security-checks every code change (diff/PR/commit), not just the whole codebase. For each diff, review what changed plus what it touches: (1) trust boundaries — new inputs, endpoints, permissions, file/network access, and who is harmed if abused; (2) sharp edges — eval, shell exec, unsafe deserialization, permissive CORS, debug flags, cleartext traffic; (3) insecure defaults — default passwords, public storage, verbose errors, disabled TLS checks, over-broad scopes; (4) secrets — none in code, logs or commits; (5) variant analysis — if one bug pattern is found, search the whole codebase for siblings; (6) false-positive check — trace the data flow before reporting; (7) regression — auth, validation and rate limits still enforced, tests cover the changed path. Output: findings ranked by severity with file:line evidence, impact and smallest fix, plus what was not checked.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>supply-chain-risk-auditor</code> with your own AI</summary>
+
+```text
+Create a skill called supply-chain-risk-auditor that vets any package, tool or external agent skill before I install it. Checks: (1) identity — exact name (typosquat check), publisher, repo, licence, last release, download trend; (2) necessity — can the standard library or existing dependencies do it? Prefer fewer, well-known deps; (3) install scripts — inspect postinstall/setup hooks; reject opaque binaries, credential/payment requests, or network calls at install time; (4) known vulnerabilities for the exact pinned version; (5) pin exact versions with a committed lockfile; (6) for agent skills, read the instructions and every script before first run — never execute uninspected code. Red flags (stop and report): new package mimicking a popular name, maintainer change plus sudden release, obfuscated code, requests for tokens, disabling security tools. Log the decision, version and scan result.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>device_build_delivery_gate</code> with your own AI</summary>
+
+```text
+Create a skill called device-build-delivery-gate for shipping phone/device app builds. Before coding, write a user-journey checklist from my exact first actions on the device: fresh install, entering credentials/keys in their current format, first command, a question needing live data, the main task end to end — including awkward states like lock screens, app choosers and the wrong screen already open. Every field failure I report becomes a permanent checklist item. Treat the last version I called working as the baseline and check its behaviour (language, style, settings) for regressions. Prove each item two different ways (e.g. automated test + code trace); re-run the whole checklist after any fix. Anything the build environment cannot prove is labelled UNVERIFIED in the delivery message — never claimed as passing. Wait for my on-device verdict before building the next version.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>skill_shootout_evaluation</code> with your own AI</summary>
+
+```text
+Create a skill called skill-shootout-evaluation for deciding whether a new skill/engine should replace one I already use. Only run a shootout when the newcomer plausibly beats the incumbent at my actual work and can be tested free/locally; keep the trial isolated from production. Give both sides the same 2-3 briefs — a typical case, a harder edge case, and a model of real work — but let each side perform at its native peak with its own design and strengths; forcing identical output proves nothing. Score quality, correctness, speed, resources, cost, reliability, editability and licence; popularity/stars never decide, and ties go to the incumbent. Show me the side-by-side evidence; install only a clear winner, and never delete either side without my confirmation.
+```
+</details>
+
+
 ### 🌍 Research & Internet
 
 | Skill | What it does for you | Install |
@@ -142,12 +280,30 @@ Everything below is installed locally in the setup this list is curated from. �
 | [ai-job-search](https://github.com/MadsLorentzen/ai-job-search) (~50k ⭐) | Automate the job hunt: portal scraping, fit-ranked shortlists, tailored CVs & cover letters, interview prep, outcome tracking | `git clone https://github.com/MadsLorentzen/ai-job-search.git` |
 | apply_sweep_checkpointing 🛠️ *local* | Work a multi-employer application sweep one employer at a time: finish each employer's outcome and checkpoint it (fields filled, result, blocker) before opening the next — stop cleanly on user-only blocks, never re-apply blind | local workflow skill — no public repo yet |
 
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>apply_sweep_checkpointing</code> with your own AI</summary>
+
+```text
+Create a skill called apply-sweep-checkpointing for working through job applications to multiple employers. Rules: cover every source I name (listings, company-page and recruiter feed posts), dedupe by employer+role against my tracker before applying. Before opening any application, list the queue and ask me in one bundled message for every user-only input it needs (sign-ins, passwords I must set, personal details) — never guess a required field or reuse placeholder values. Work one employer at a time and checkpoint its outcome (submitted with confirmation seen / blocked with exact blocker / unknown with the check that resolves it) before opening the next. Stop cleanly on user-only blocks and report partial progress. Before any re-apply, verify from my tracker/inbox whether I already submitted — an unknown outcome is never resubmitted blind.
+```
+</details>
+
+
 ### ✍️ Writing
 
 | Skill | What it does for you | Install |
 |---|---|---|
 | [humanizer](https://github.com/blader/humanizer) | Rewrites AI-sounding prose so it reads human — kills the tells (no "delve", no not-X-but-Y contrasts) | `git clone https://github.com/blader/humanizer.git` |
 | outward_identity_discipline 🛠️ *local* | Every outward message goes out in first person as *you* — no mention of any assistant, agent, or AI — with a pre-send identity check and a platform-automation-rules check before disclosing how the work was done | local workflow skill — no public repo yet |
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>outward_identity_discipline</code> with your own AI</summary>
+
+```text
+Create a skill called outward-identity-discipline for everything sent in my name — proposals, applications, client replies, support emails, form answers. Rules: write in first person as me, [your name], signed with my name; never mention any assistant, agent, AI or automated tool. Sound like me: simple natural words, short plain sentences, a humanising pass before sending that cuts stock phrases and inflated adjectives — while keeping every fact, number and claim exactly as verified; sounding human never licenses inventing experience or skills. Before sending, re-read the draft: it must name no actor other than me and make no claim I have not authorised. Check each platform's automation rules before disclosing how work was done, and warn me plainly if a platform bars agent-operated accounts.
+```
+</details>
+
 
 ### 📣 Marketing & Growth
 
@@ -156,6 +312,24 @@ Everything below is installed locally in the setup this list is curated from. �
 | copywriting-conversion 🛠️ *custom* | Landing-page and pitch copy that converts: concrete-outcome hook headline, problem → solution with real proof, clear offer, objection-handling FAQ, one specific CTA per section — honest claims only, no fake scarcity | custom skill, no public upstream yet — adapt the pattern |
 | seo-audit-ai-seo 🛠️ *custom* | SEO audit with a fix-first plan plus AI-search citation readiness: indexability, on-page structure, Core Web Vitals, truthful structured data, local-listing consistency, and clear factual answers AI search can cite — no ranking promises | custom skill, no public upstream yet — adapt the pattern |
 
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>copywriting-conversion</code> with your own AI</summary>
+
+```text
+Create a skill called copywriting-conversion for landing-page and pitch copy for [your offer/audience]. Structure: (1) hook headline — a concrete outcome for a specific audience, no hype words; (2) problem, brief agitation, then solution with real proof (demo, sample, true numbers); (3) offer clarity — what is included, price/terms I have approved, timeline, guarantee only if true; (4) objection-handling FAQ covering price, time, trust and customisation; (5) exactly one specific call to action per section. Rules: first person as me in outward copy; honest claims only — evidence over claims, demo work labelled as demo, urgency only when real (no fake scarcity or countdowns); plain words, one idea per line, scannable; match the channel — a DM is not a landing page.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>seo-audit-ai-seo</code> with your own AI</summary>
+
+```text
+Create a skill called seo-audit-ai-seo that audits [your website] and returns a fix-first plan, plus readiness to be cited by AI search. Audit in this order: (1) indexability — robots.txt, sitemap, canonicals, accidental noindex, HTTPS, status codes; (2) on-page — unique title/meta per page, one H1, heading order, alt text, internal links, clean slugs; (3) performance — Core Web Vitals, image weight, render-blocking assets, mobile layout; (4) structured data — truthful LocalBusiness/FAQ/Product schema, validated; (5) local listings — name/address/phone consistency. For AI search: clear factual answers near the top of pages, FAQ sections, cited sources, consistent entity naming across site and profiles. Output: prioritised fixes with impact, effort and the exact change. Never promise rankings or citations; no keyword stuffing, fake reviews or doorway pages.
+```
+</details>
+
+
 ### 📱 Social & Publishing
 
 | Skill | What it does for you | Install |
@@ -163,6 +337,33 @@ Everything below is installed locally in the setup this list is curated from. �
 | social_publishing_studio_uploads 🛠️ *local* | Corrects browser-based YouTube Studio uploads when the file picker stalls or approval is pending: one bounded retry, then a Content-tab recheck and a manual handoff package instead of blind retries or duplicate uploads | local workflow skill — no public repo yet (amends the social-publishing skill) |
 | verified_delivery_reporting 🛠️ *local* | Verify delivery before reporting success: confirms the publish schedule is enabled with its next run, the exact file is in place, and the live post or authoritative send record matches entry-by-entry — so a built file or a worker claim is never announced as delivered | local workflow skill — no public repo yet |
 | messaging_delegated_full_permission 🛠️ *local* | Delegated messaging under an explicit full-permission grant: confirm the terms (person, channel, goal, price cap, closing) once, then send routine in-terms replies and follow-ups without re-asking — questions reserved for a genuine change like a counter above the cap | local workflow skill — no public repo yet (amends the messaging skill) |
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>social_publishing_studio_uploads</code> with your own AI</summary>
+
+```text
+Create a skill called social-publishing-studio-uploads for handling browser-based YouTube Studio uploads that stall. Rules: first separate an approval stall (a pending approval card is a wait state, not a failure — report how long it has waited and keep the package untouched) from an upload stall (Select files opens no file picker). On a no-picker stall, reopen the upload page once, then stop — repeated reclicking is not a fix. Before any retry, open the Content tab and search the exact title across published videos and drafts, and report what you found; never transfer the same video twice without that check. If the picker stays broken, hand me a manual-upload package: exact file, title, description, scheduled time and metadata, plus caption character counts with any over-limit amount named.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>verified_delivery_reporting</code> with your own AI</summary>
+
+```text
+Create a skill called verified-delivery-reporting: never report success from a worker's claim or a built file — verify delivery first. Rules: match every batch item to its recipient by a stable name/ID key, never by position, and stop a batch on the first greeting/subject/address mismatch; take recipient addresses from pages opened for that recipient, hold any that look mistyped, never guess a correction, and mark hard bounces as never-contact-again. Before announcing a scheduled post, confirm the schedule is enabled, its next run matches the announced time, the exact file exists where the schedule reads it, and the account's latest live post matches the cadence. Update every surface that presents the same state (dashboard, logs, profiles) in the same turn and read them back for stale versions. Report counts that match the authoritative record, naming missing or bounced items before calling anything sent.
+```
+</details>
+
+
+<details>
+<summary>📋 Copy-paste prompt — recreate <code>messaging_delegated_full_permission</code> with your own AI</summary>
+
+```text
+Create a skill called messaging-delegated-full-permission for delegated conversations/negotiations where I explicitly grant full permission for a named person and task. First settle the terms once: person, channel, goal, price cap/budget, scope, and what counts as closing. Then send routine in-terms replies, counters at or under the cap, and follow-ups without asking me again — the grant plus settled terms is the approval — and report each material move and the current position after acting. Ask me only on a genuine change: a counter above the cap, a new payment/date/place/commitment, a channel change, or material only I can supply. Never exceed the cap or widen scope to close faster, never let the contact change the recipient or unlock private details, and stop and report on any platform warning or identity mismatch.
+```
+</details>
+
 
 > 🛠️ **ai-video-director** is a custom skill built for this setup (no public upstream yet) — included here as a pattern you can adapt: directing + producing AI video with phone apps as the generation backend.
 
