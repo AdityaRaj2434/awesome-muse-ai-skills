@@ -1,8 +1,8 @@
 # Awesome Muse AI Skills
 
-[![Skills](https://img.shields.io/badge/skills-58-blue)](#skill-catalog) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Skills](https://img.shields.io/badge/skills-61-blue)](#skill-catalog) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A curated collection of 58 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instruction set that teaches an assistant how to perform a specific task reliably — producing video, reviewing code, conducting research, or managing applications. Each entry below has been installed and used in a working setup. The collection is organised so that a new user can adopt a small, relevant subset first and expand only as needed.
+A curated collection of 61 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instruction set that teaches an assistant how to perform a specific task reliably — producing video, reviewing code, conducting research, or managing applications. Each entry below has been installed and used in a working setup. The collection is organised so that a new user can adopt a small, relevant subset first and expand only as needed.
 
 ## Contents
 
@@ -16,7 +16,7 @@ A curated collection of 58 skills for AI assistants such as Muse, Claude, and Ch
 
 ## Getting Started
 
-Installing all 58 skills is neither necessary nor advisable. The following 20 skills form a practical starting set, grouped by area of work. Install the group that matches your work; add further skills from the catalog when a specific task requires one.
+Installing all 61 skills is neither necessary nor advisable. The following 20 skills form a practical starting set, grouped by area of work. Install the group that matches your work; add further skills from the catalog when a specific task requires one.
 
 ### General
 
@@ -119,6 +119,9 @@ The full collection, grouped by category. Descriptions state what each skill doe
 | [prompt-motion-web-design](https://prompt-motion.com) | Improves website design with considered motion design, avoiding generic template appearance. | <details><summary>Copy prompt</summary><pre>Create a skill called prompt-motion-web-design for upgrading my website/landing<br>page design with motion, so it never looks like a generic template. For each<br>job, first write a five-section motion brief: inputs (brand, audience, content),<br>direction (one signature moment the page builds toward), structure (sections and<br>camera/scroll moves, named specifically — dolly, orbit, rise, dive), build rules<br>(one typeface, at most 3 colours, springs/physics easing instead of linear<br>tweens, one continuous speed curve per glide), and gotchas. Then build it,<br>screenshot frames at each beat, and check motion, focus and text legibility<br>before presenting. Guardrails: borrow motion structure and craft only — never<br>another creator&#x27;s brand, copy or assets; state honestly if a reference<br>effect needs tools I do not have.</pre></details> |
 | [diagram-design](https://github.com/cathrynlavery/diagram-design) | Produces clean, shareable diagrams: flowcharts, system maps, and timelines. | `git clone https://github.com/cathrynlavery/diagram-design.git` |
 | [emilkowalski-skills](https://github.com/emilkowalski/skills) | Fifteen focused skills for interface polish and animation detail. | `npx skills@latest add emilkowalski/skills` |
+| [gsap-core](https://github.com/greensock/gsap-skills) | Official GSAP guidance for core web animation: tweens, easing, staggering, and reduced-motion handling. | `git clone https://github.com/greensock/gsap-skills.git` |
+| [gsap-scrolltrigger](https://github.com/greensock/gsap-skills) | Official GSAP guidance for scroll-linked animation, including pinning, scrubbing, and parallax. | `git clone https://github.com/greensock/gsap-skills.git` |
+| [motion](https://github.com/Prisma-Labs-Dev/skills) | Builds React interface animation with Motion (formerly Framer Motion): gestures, layout transitions, and exit animations. | `git clone https://github.com/Prisma-Labs-Dev/skills.git` |
 | [anatomy-isometric](https://github.com/wheresryan22/anatomy) | Explains complex technical concepts as working animated machine diagrams. | `git clone https://github.com/wheresryan22/anatomy.git` |
 | `web-asset-generator` | Generates favicons, app icons, and social-share images at all required sizes. | <details><summary>Copy prompt</summary><pre>Create a skill called web-asset-generator that produces favicons, app icons and<br>social images to spec for [your site/app]. Inputs: brand mark/logo, brand<br>colours and fonts, site/app name. Deliverables: favicon as SVG plus ICO/PNG at<br>16/32/48, apple-touch-icon 180x180, manifest icons 192/512 including a maskable<br>variant; Android adaptive icon foreground/background layers plus 512x512 store<br>listing icon if it is an app; OG/social image 1200x630 with the title readable<br>at thumbnail size and safe margins. Rules: export everything from one vector<br>master and keep the source file; check legibility at 16px and in dark/light<br>mode; verify every file opens, dimensions are exact, and HTML/manifest<br>references point at the right files; report all paths.</pre></details> |
 | `project_visual_identity` | Assigns each project a distinct visual identity — colour, typography, and layout — derived from the project itself. | <details><summary>Copy prompt</summary><pre>Create a skill called project-visual-identity: every website, dashboard or<br>portfolio I build gets its own visual identity chosen from the project itself.<br>Before building, name the direction in the brief — palette, typeface, layout<br>idea, and a banned list (colours/looks to avoid) — derived from what the project<br>is and who it serves. Check my recent projects first so the new one does not<br>repeat the last project&#x27;s colours or layout. Component libraries and<br>templates are sources of structure/code only, never of palette: reuse exact code<br>if useful, then recolour and retype it to the project&#x27;s direction. Before<br>presenting, search the build for banned/source-library colours, compare side by<br>side with my most recent project, and state the chosen direction in one line.</pre></details> |
@@ -191,7 +194,7 @@ The following skills are retained for reference. Each has been superseded by a c
 
 ## On the Radar
 
-The following skills appear promising but have not yet been installed or verified in this setup. They are listed for evaluation only and are not part of the count of 58.
+The following skills appear promising but have not yet been installed or verified in this setup. They are listed for evaluation only and are not part of the count of 61.
 
 | Skill | Description | Source / Install |
 |---|---|---|
