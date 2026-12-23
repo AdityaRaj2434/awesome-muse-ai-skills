@@ -1,6 +1,6 @@
 # ✨ Awesome Muse AI Skills
 
-> 65 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
+> 68 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, research assistant, and engineering team — all installed, tested, and documented with copy-paste install commands.
 
 If you run an AI agent (Muse, Claude Code, or any agent that supports skill packs), these are the highest-leverage upgrades you can install. Each one below is **free**, **open-source**, and **verified working** in a real daily-driver setup.
 
@@ -17,6 +17,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | ai-video-director 🛠️ *custom* | Directs cinematic AI video like a film director — camera language, shot lists, character consistency, captions & branding | custom skill, no public upstream yet — adapt the pattern |
 | [animated-short-film](https://github.com/sonlovinbot/Muse-animated-short-film) | End-to-end animated short film pipeline: character sheets → story bible → keyframes → per-scene prompts → voiceover → ffmpeg assembly | `git clone https://github.com/sonlovinbot/Muse-animated-short-film.git` |
 | [hyperframes](https://github.com/heygen-com/hyperframes) | Deterministic MP4 video from HTML/CSS animations — lyric videos, explainers, motion graphics, captioned clips | `git clone https://github.com/heygen-com/hyperframes.git` |
+| [cinetic](https://github.com/Leonxlnx/cinetic) | Motion-design films for coding agents (MIT): brief a launch, feature demo, product update or explainer — Cinetic Studio helps script, animate, cut to music and check the export, and you get the film *and* the editable code (Remotion kit) | `git clone https://github.com/Leonxlnx/cinetic.git` |
 | [video-use](https://github.com/browser-use/video-use) | Edit video by *conversation*: "cut the filler words, grade it warm, burn subtitles" — transcribe → cut → grade → captions | `git clone https://github.com/browser-use/video-use.git` |
 | [openfilm](https://github.com/openfilm/openfilm) | Turn any coding agent into a video agent: it writes the film as animated web pages (`film.html` + `window.film` `frame(t)` contract), a local Studio editor lets you change anything by hand, then export MP4/GIF/stems or Premiere/Final Cut timelines | `git clone https://github.com/openfilm/openfilm.git` |
 | [ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) | Local-first browser AI video editor + agent skill: CapCut-style multi-track timeline with local AI captions, voiceover, music & repair, reversible declarative edits, deterministic offline export | `git clone https://github.com/MartinDelophy/ai-video-editor.git` |
@@ -49,6 +50,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 |---|---|---|
 | [voicestudio](https://github.com/debpalash/VoiceStudio) | Voice cloning & design, video dubbing, dictation, transcription, audiobooks (646 languages) via local backend | `git clone https://github.com/debpalash/VoiceStudio.git` |
 | [gemini-live-api-dev](https://github.com/google-gemini/gemini-skills) | Official Google skill for real-time bidirectional audio/video apps on the Gemini Live API — Live Interactions (WebRTC/WebSocket), ephemeral auth tokens, VAD, async tools, live translation & transcription, legacy-model migration (Apache-2.0) | `git clone https://github.com/google-gemini/gemini-skills.git` (skill lives at `skills/gemini-live-api-dev/`) |
+| phone-call 🛠️ *custom* | Place a real phone call in India and bring back what they said: an AI voice agent dials, asks up to five short questions in Hindi or English, and returns a summary, answers and full transcript — paid stack or open-source stack (local LLM/STT/TTS + self-hosted LiveKit) | custom skill, no public upstream yet — adapt the pattern |
 
 ### 🌐 Web, 3D & Diagrams
 
@@ -83,6 +85,7 @@ If you run an AI agent (Muse, Claude Code, or any agent that supports skill pack
 | differential-security-review 🛠️ *custom* | Security-check every code change, not just the whole codebase: trust boundaries, sharp edges, insecure defaults, secrets, variant analysis for sibling bugs, and a false-positive check before any finding is reported | custom skill, no public upstream yet — adapt the pattern |
 | supply-chain-risk-auditor 🛠️ *custom* | Flag risky npm/PyPI/Gradle packages and external skills *before* installing: typosquat and publisher checks, install-script inspection, known-CVE lookup, pinned versions with lockfiles, safety scan before first run | custom skill, no public upstream yet — adapt the pattern |
 | device_build_delivery_gate 🛠️ *local* | Gate phone/device app builds on the real user journey: written checklist from the user's exact first actions, each item proven two different ways, baseline regressions checked, and anything the build environment cannot prove labelled UNVERIFIED in the delivery message | local workflow skill — no public repo yet |
+| skill_shootout_evaluation 🛠️ *local* | Compare a new skill or engine against the installed one peak-vs-peak on the same 2–3 briefs (typical, harder/edge, real-work model), scored on quality, correctness, speed, resources, cost, reliability and editability — install only a clear winner, retire the loser only with the user's confirmation | local workflow skill — no public repo yet |
 
 ### 🌍 Research & Internet
 
@@ -196,6 +199,9 @@ git clone https://github.com/heygen-com/hyperframes.git
 | Landing-page copy | Hype headlines, vague offers, five competing CTAs | Concrete outcome, real proof, objection FAQ, one specific CTA per section |
 | Getting found on Google + AI search | Keyword stuffing and ranking promises | Fix-first SEO audit plus citation-ready answers, schema and entity consistency |
 | Second project, same look | Every site ships in the component library's house palette — or a repeat of your last project's colours | Identity named from the project first (palette, typeface, layout, banned list), exact component code recoloured to match, result checked side by side against recent projects |
+| Motion-design launch film | Identical-design tests / generic templates, or paying for motion design | Cinetic directs, animates, scores and reviews the film in Remotion — script to checked export, with editable code |
+| Asking a shop / person by phone | Calling yourself and taking notes, or messaging and waiting | AI voice agent dials in Hindi or English, asks up to five short questions, returns summary + answers + transcript |
+| Choosing between two skills/engines | Star counts and hype, or forcing both into identical designs that hide their strengths | Peak-vs-peak shootout on the same 2–3 briefs, scored on quality/correctness/speed/cost — clear winner installed, loser retired only on confirmation |
 
 ---
 
