@@ -1,8 +1,8 @@
 # Awesome Muse AI Skills
 
-[![Skills](https://img.shields.io/badge/skills-61-blue)](#skill-catalog) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Skills](https://img.shields.io/badge/skills-63-blue)](#skill-catalog) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A curated collection of 61 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instruction set that teaches an assistant how to perform a specific task reliably — producing video, reviewing code, conducting research, or managing applications. Each entry below has been installed and used in a working setup. The collection is organised so that a new user can adopt a small, relevant subset first and expand only as needed.
+A curated collection of 63 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instruction set that teaches an assistant how to perform a specific task reliably — producing video, reviewing code, conducting research, or managing applications. Each entry below has been installed and used in a working setup. The collection is organised so that a new user can adopt a small, relevant subset first and expand only as needed.
 
 ## Contents
 
@@ -16,14 +16,16 @@ A curated collection of 61 skills for AI assistants such as Muse, Claude, and Ch
 
 ## Getting Started
 
-Installing all 61 skills is neither necessary nor advisable. The following 20 skills form a practical starting set, grouped by area of work. Install the group that matches your work; add further skills from the catalog when a specific task requires one.
+Installing all 63 skills is neither necessary nor advisable. The following 20 skills form a practical starting set, grouped by area of work. Install the group that matches your work; add further skills from the catalog when a specific task requires one.
 
 ### General
 
 | Skill | Description | Source / Install |
 |---|---|---|
 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Gives an AI assistant read access to web pages, YouTube subtitles, GitHub, and RSS feeds without API fees. | `git clone https://github.com/Panniantong/Agent-Reach.git` |
+| `competitor_reverse_engineering` | Tears down a competitor product component by component from lawful public sources, grading each claim as evidence, inference, or unknown. | <details><summary>Copy prompt</summary><pre>Create a skill called competitor-reverse-engineering for tearing down<br>[competitor product] against [your product]. State the limits first: lawful<br>public sources (pages, docs, demos, changelogs, papers, patents, job posts,<br>a supplied artifact) can show behaviour and some components; proprietary<br>training data, internal code and private infrastructure stay unknown —<br>never present extracted internals or bypassed access as a route.<br><br>Build a component checklist before searching: input and wake methods,<br>speech and language handling, models, planning, tools and actions, memory<br>and learning, safety and confirmation gates, latency, offline behaviour,<br>platforms, pricing, data and privacy. Cover training only where a public<br>source states it; mark the rest unknown.<br><br>Label every finding evidence, inference or unknown, with its source and<br>date; a marketing claim is a claim to test, never proof. Keep a leftover<br>list of unsettled components with the exact test or document that would<br>settle each. Compare against [your product] on the same checklist, rank<br>gaps by user impact and build cost, and give a short plain verdict first,<br>then the component detail.</pre></details> |
 | [humanizer](https://github.com/blader/humanizer) | Rewrites machine-generated text so that it reads naturally, as if written by a person. | `git clone https://github.com/blader/humanizer.git` |
+| [caveman](https://github.com/JuliusBrussee/caveman) | Makes replies brief and answer-first, cutting filler while keeping every technical fact exact. | `git clone https://github.com/JuliusBrussee/caveman.git` |
 | `spec-driven-coding` | A specification-first development workflow: plan, implement in small verified steps, test, then release. | <details><summary>Copy prompt</summary><pre>Create a skill called spec-driven-coding, a spec-first workflow I use before<br>building any feature. Steps:<br><br>(1) Spec first — one page: goal, user journey, inputs/outputs, edge cases,<br>non-goals, acceptance tests; no code until the spec is checkable.<br><br>(2) Plan — small verifiable steps, each naming its test/proof; log architecture<br>and security decisions.<br><br>(3) Build the smallest slice that passes one acceptance test; park extras in<br>non-goals.<br><br>(4) Test like a senior — unit tests for logic, journey simulation for UI,<br>regression check against the last working version; verify twice by different<br>methods and label anything unproven UNVERIFIED.<br><br>(5) Debug from evidence — reproduce first, one hypothesis at a time, fix root<br>cause, re-run the whole checklist. Ship gate: acceptance tests pass, limitations<br>listed, never claim a pass I did not check.</pre></details> |
 | [security-audit](https://github.com/cloudflare/security-audit-skill) | Configures an AI assistant as a security auditor that verifies each finding before reporting it. | `git clone https://github.com/cloudflare/security-audit-skill.git` |
 | `supply-chain-risk-auditor` | Assesses a package or skill for security and supply-chain risk before installation. | <details><summary>Copy prompt</summary><pre>Create a skill called supply-chain-risk-auditor that vets any package, tool or<br>external agent skill before I install it. Checks:<br><br>(1) identity — exact name (typosquat check), publisher, repo, licence, last<br>release, download trend;<br><br>(2) necessity — can the standard library or existing dependencies do it? Prefer<br>fewer, well-known deps;<br><br>(3) install scripts — inspect postinstall/setup hooks; reject opaque binaries,<br>credential/payment requests, or network calls at install time;<br><br>(4) known vulnerabilities for the exact pinned version;<br><br>(5) pin exact versions with a committed lockfile;<br><br>(6) for agent skills, read the instructions and every script before first run —<br>never execute uninspected code. Red flags (stop and report): new package<br>mimicking a popular name, maintainer change plus sudden release, obfuscated<br>code, requests for tokens, disabling security tools. Log the decision, version<br>and scan result.</pre></details> |
@@ -146,6 +148,7 @@ The full collection, grouped by category. Descriptions state what each skill doe
 | Skill | Description | Source / Install |
 |---|---|---|
 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Gives an AI assistant read access to web pages, YouTube subtitles, GitHub, and RSS feeds without API fees. | `git clone https://github.com/Panniantong/Agent-Reach.git` |
+| `competitor_reverse_engineering` | Tears down a competitor product component by component from lawful public sources, grading each claim as evidence, inference, or unknown. | <details><summary>Copy prompt</summary><pre>Create a skill called competitor-reverse-engineering for tearing down<br>[competitor product] against [your product]. State the limits first: lawful<br>public sources (pages, docs, demos, changelogs, papers, patents, job posts,<br>a supplied artifact) can show behaviour and some components; proprietary<br>training data, internal code and private infrastructure stay unknown —<br>never present extracted internals or bypassed access as a route.<br><br>Build a component checklist before searching: input and wake methods,<br>speech and language handling, models, planning, tools and actions, memory<br>and learning, safety and confirmation gates, latency, offline behaviour,<br>platforms, pricing, data and privacy. Cover training only where a public<br>source states it; mark the rest unknown.<br><br>Label every finding evidence, inference or unknown, with its source and<br>date; a marketing claim is a claim to test, never proof. Keep a leftover<br>list of unsettled components with the exact test or document that would<br>settle each. Compare against [your product] on the same checklist, rank<br>gaps by user impact and build cost, and give a short plain verdict first,<br>then the component detail.</pre></details> |
 
 ### Careers
 
@@ -159,6 +162,7 @@ The full collection, grouped by category. Descriptions state what each skill doe
 | Skill | Description | Source / Install |
 |---|---|---|
 | [humanizer](https://github.com/blader/humanizer) | Rewrites machine-generated text so that it reads naturally, as if written by a person. | `git clone https://github.com/blader/humanizer.git` |
+| [caveman](https://github.com/JuliusBrussee/caveman) | Makes replies brief and answer-first, cutting filler while keeping every technical fact exact. | `git clone https://github.com/JuliusBrussee/caveman.git` |
 | `outward_identity_discipline` | Ensures material sent in your name is written in the first person, in plain language, with no reference to AI assistance. | <details><summary>Copy prompt</summary><pre>Create a skill called outward-identity-discipline for everything sent in my name<br>— proposals, applications, client replies, support emails, form answers. Rules:<br>write in first person as me, [your name], signed with my name; never mention any<br>assistant, agent, AI or automated tool. Sound like me: simple natural words,<br>short plain sentences, a humanising pass before sending that cuts stock phrases<br>and inflated adjectives — while keeping every fact, number and claim exactly as<br>verified; sounding human never licenses inventing experience or skills. Before<br>sending, re-read the draft: it must name no actor other than me and make no<br>claim I have not authorised. Check each platform&#x27;s automation rules before<br>disclosing how work was done, and warn me plainly if a platform bars<br>agent-operated accounts.</pre></details> |
 
 ### Marketing
@@ -194,7 +198,7 @@ The following skills are retained for reference. Each has been superseded by a c
 
 ## On the Radar
 
-The following skills appear promising but have not yet been installed or verified in this setup. They are listed for evaluation only and are not part of the count of 61.
+The following skills appear promising but have not yet been installed or verified in this setup. They are listed for evaluation only and are not part of the count of 63.
 
 | Skill | Description | Source / Install |
 |---|---|---|
