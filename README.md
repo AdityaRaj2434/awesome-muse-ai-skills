@@ -1,8 +1,8 @@
 # Awesome Muse AI Skills
 
-[![Skills](https://img.shields.io/badge/skills-65-blue)](#skill-catalog) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Skills](https://img.shields.io/badge/skills-66-blue)](#skill-catalog) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A curated collection of 65 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instruction set that teaches an assistant how to perform a specific task reliably — producing video, reviewing code, conducting research, or managing applications. Each entry below has been installed and used in a working setup. The collection is organised so that a new user can adopt a small, relevant subset first and expand only as needed.
+A curated collection of 66 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instruction set that teaches an assistant how to perform a specific task reliably — producing video, reviewing code, conducting research, or managing applications. Each entry below has been installed and used in a working setup. The collection is organised so that a new user can adopt a small, relevant subset first and expand only as needed.
 
 ## Contents
 
@@ -16,7 +16,7 @@ A curated collection of 65 skills for AI assistants such as Muse, Claude, and Ch
 
 ## Getting Started
 
-Installing all 65 skills is neither necessary nor advisable. The following 20 skills form a practical starting set, grouped by area of work. Install the group that matches your work; add further skills from the catalog when a specific task requires one.
+Installing all 66 skills is neither necessary nor advisable. The following 20 skills form a practical starting set, grouped by area of work. Install the group that matches your work; add further skills from the catalog when a specific task requires one.
 
 ### General
 
@@ -150,6 +150,7 @@ The full collection, grouped by category. Descriptions state what each skill doe
 |---|---|---|
 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | Gives an AI assistant read access to web pages, YouTube subtitles, GitHub, and RSS feeds without API fees. | `git clone https://github.com/Panniantong/Agent-Reach.git` |
 | `competitor_reverse_engineering` | Tears down a competitor product component by component from lawful public sources, grading each claim as evidence, inference, or unknown. | <details><summary>Copy prompt</summary><pre>Create a skill called competitor-reverse-engineering for tearing down<br>[competitor product] against [your product]. State the limits first: lawful<br>public sources (pages, docs, demos, changelogs, papers, patents, job posts,<br>a supplied artifact) can show behaviour and some components; proprietary<br>training data, internal code and private infrastructure stay unknown —<br>never present extracted internals or bypassed access as a route.<br><br>Build a component checklist before searching: input and wake methods,<br>speech and language handling, models, planning, tools and actions, memory<br>and learning, safety and confirmation gates, latency, offline behaviour,<br>platforms, pricing, data and privacy. Cover training only where a public<br>source states it; mark the rest unknown.<br><br>Label every finding evidence, inference or unknown, with its source and<br>date; a marketing claim is a claim to test, never proof. Keep a leftover<br>list of unsettled components with the exact test or document that would<br>settle each. Compare against [your product] on the same checklist, rank<br>gaps by user impact and build cost, and give a short plain verdict first,<br>then the component detail.</pre></details> |
+| `open_exploration_research` | Researches an open question such as business or startup ideas as a broad map across fields, with named local competitors and unit numbers, before narrowing on the user's signal. | <details><summary>Copy prompt</summary><pre>Create a skill called open-exploration-research for researching an open<br>question, such as business or startup ideas, in [your city/market].<br>Broaden first: draw a map across fields instead of a shortlist to defend.<br>Do not anchor options to my current skills, current income work, or an<br>assumed budget; those are filters for a later narrowing pass. Keep service<br>work sold by the hour distinct from a business that earns without my daily<br>delivery, and rank profit options by margin and repeat revenue.<br><br>Prove each option against the local ground: cite the foreign or reference<br>proof with its source, labelling whether a figure is reported revenue,<br>reported profit, funding, or a third-party estimate. Name the local<br>competitors already operating in [your city/market]; never claim a space<br>is empty without checking. Give unit numbers with the arithmetic shown:<br>start capital, price, gross margin, revenue and profit at one unit and at<br>a small scale, and break-even. Label modelled numbers as estimates and<br>name what would settle each one. Flag crowded options plainly.<br><br>Present the map ranked within each field and overall, stating what the<br>ranking weighs, and end by asking which few options I want taken deeper.<br>Narrow only on my signal; if I correct the frame, rebuild the map under<br>the new frame instead of defending the old one.</pre></details> |
 
 ### Careers
 
@@ -205,7 +206,7 @@ The following skills are retained for reference. Each has been superseded by a c
 
 ## On the Radar
 
-The following skills appear promising but have not yet been installed or verified in this setup. They are listed for evaluation only and are not part of the count of 65.
+The following skills appear promising but have not yet been installed or verified in this setup. They are listed for evaluation only and are not part of the count of 66.
 
 | Skill | Description | Source / Install |
 |---|---|---|
