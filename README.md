@@ -1,8 +1,8 @@
 # Awesome Muse AI Skills
 
-[![Skills](https://img.shields.io/badge/skills-71-blue)](#skill-catalog) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Skills](https://img.shields.io/badge/skills-83-blue)](#skill-catalog) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-A curated collection of 71 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instruction set that teaches an assistant how to perform a specific task reliably — producing video, reviewing code, conducting research, or managing applications. Each entry below has been installed and used in a working setup. The collection is organised so that a new user can adopt a small, relevant subset first and expand only as needed.
+A curated collection of 83 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instruction set that teaches an assistant how to perform a specific task reliably — producing video, reviewing code, conducting research, or managing applications. Each entry below has been installed and used in a working setup. The collection is organised so that a new user can adopt a small, relevant subset first and expand only as needed.
 
 ## Contents
 
@@ -16,7 +16,7 @@ A curated collection of 71 skills for AI assistants such as Muse, Claude, and Ch
 
 ## Getting Started
 
-Installing all 71 skills is neither necessary nor advisable. The following 22 skills form a practical starting set, grouped by area of work. Install the group that matches your work; add further skills from the catalog when a specific task requires one.
+Installing all 83 skills is neither necessary nor advisable. The following 22 skills form a practical starting set, grouped by area of work. Install the group that matches your work; add further skills from the catalog when a specific task requires one.
 
 ### General
 
@@ -103,7 +103,174 @@ The full collection, grouped by category. Descriptions state what each skill doe
 | [title-formulas](https://theoardley.orderly-oak.workers.dev/) | Gives you Three established formulas for writing video titles that attract viewers. | [Free download](https://theoardley.orderly-oak.workers.dev/) |
 | [ad-or-real](https://theoardley.orderly-oak.workers.dev/) | Assesses whether a YouTube video's view count reflects organic viewing or paid promotion. | [Free download](https://theoardley.orderly-oak.workers.dev/) |
 | `local-dub` | Dubs video into another language using local text-to-speech, without API keys. | <details><summary>Copy prompt</summary><pre>Create a skill called local-dub that dubs my finished video into [target<br>language] using only local, keyless text-to-speech plus ffmpeg — no cloud TTS or<br>API keys. Inputs: video file, timed script or subtitles, target language, and my<br>chosen local voice. Workflow: translate/adapt each line to fit its time slot<br>(shorten rather than speed up unnaturally); synthesize one audio file per line,<br>sequentially; measure every line&#x27;s duration and re-do any line that<br>overruns its slot; delay each line to its slot start, mix, normalize loudness to<br>about -16 LUFS with true peak under -2 dB; mux with the original video stream<br>copied. Never mix over the original narration track. Verify duration, resolution<br>and loudness numerically before delivering, and report the numbers.</pre></details> |
-| `media-revision-delivery` | Governs delivery of revised video: versioned filenames, verified audio levels, and checks against stale files. | <details><summary>Copy prompt</summary><pre>Create a skill called media-revision-delivery for shipping revised videos/audio<br>without cache or mastering mistakes. Rules: every revision gets a new versioned<br>filename (never overwrite the delivered file) and I name the exact file in my<br>delivery message. Measure loudness numerically (integrated LUFS + true peak)<br>before delivering; fix quiet or clipping masters by rebuilding from clean source<br>tracks, never by boosting a mastered file. Extract stills from the exact<br>delivery file at each beat and inspect them: visuals must literally match what<br>the narration names (objects and counts), exactly one subtitle block unless the<br>design says otherwise, text centred and clear of platform UI zones, and the<br>final 3-5 seconds checked on their own. Classify motion honestly — never present<br>stills-with-narration as animation.</pre></details> |
+| `media_revision_delivery` | Governs delivery of revised video: versioned filenames, verified audio levels, and checks against stale files. | <details><summary>Copy prompt</summary><pre>Create a skill called media-revision-delivery for shipping revised videos/audio<br>without cache or mastering mistakes. Rules: every revision gets a new versioned<br>filename (never overwrite the delivered file) and I name the exact file in my<br>delivery message. Measure loudness numerically (integrated LUFS + true peak)<br>before delivering; fix quiet or clipping masters by rebuilding from clean source<br>tracks, never by boosting a mastered file. Extract stills from the exact<br>delivery file at each beat and inspect them: visuals must literally match what<br>the narration names (objects and counts), exactly one subtitle block unless the<br>design says otherwise, text centred and clear of platform UI zones, and the<br>final 3-5 seconds checked on their own. Classify motion honestly — never present<br>stills-with-narration as animation.</pre></details> |
+| `ariitor-cartoon-history-shorts` | Produces 60-90 second vertical cartoon history Shorts drawn entirely in code, with narration, captions, music, and sound effects. | <details><summary>Copy prompt</summary><pre>Create a skill called ariitor-cartoon-history-shorts that makes<br>
+60-90 second vertical cartoon history Shorts for [your channel].<br>
+<br>
+Every frame is drawn by code (JavaScript/canvas) and every sound<br>
+is generated locally; use no image or video generator and no<br>
+paid API. Style: inked cartoon people with clear acting, painted<br>
+2.5D places, warm light with blue shade, blurred backgrounds,<br>
+a moving camera, a narrator, yellow captions, music, and synced<br>
+sound effects.<br>
+<br>
+Workflow: check every historical fact from reliable sources and<br>
+keep the links; drop anything unconfirmed or label it as legend;<br>
+show me the script before drawing. Then cast 3-7 recognisable<br>
+original characters, build each shot, render a contact sheet to<br>
+check framing, fix problems, and only then render the full film<br>
+at 1080x1920 with voice, captions, and sound.<br>
+<br>
+Guardrails: never copy another creator's characters, scripts,<br>
+or shots; state honestly anything you could not verify,<br>
+including audio you cannot hear.</pre></details> |
+| `ariitor-year-challenge-shorts` | Produces vertical cartoon Shorts about one exercise repeated daily for a month or a year, with progress, seasons, and muscle views drawn in code. | <details><summary>Copy prompt</summary><pre>Create a skill called ariitor-year-challenge-shorts that makes<br>
+vertical cartoon Shorts about one simple exercise done every<br>
+day for 30 days or a year, for [your channel].<br>
+<br>
+Everything is drawn by code, with no image or video generator.<br>
+Structure: one action and one clear number (for example<br>
+[starting number] to [goal number] [exercise]); the hero fails<br>
+for the first third, improves visibly, seasons change behind<br>
+him, x-ray shots show the muscles working, a poster fills with<br>
+crosses, and a comic side character holds up score cards.<br>
+<br>
+Workflow: write the beats first with seconds and words and show<br>
+me that list; check any claim about the body against a reliable<br>
+source and say plainly that the hero's numbers are invented;<br>
+build one film file, render a still of every shot to check for<br>
+covered faces or cut-off limbs, fix, then render the final<br>
+1080x1920 MP4 with music and sound.<br>
+<br>
+Guardrails: the first frame must already show the hook; one idea<br>
+per shot; original characters only; label anything unverified.</pre></details> |
+| `ariitor-mildlyelsewhere-kit` | Produces cinematic 3D cutaway films in code: an exterior view opens into a cross-section, the camera travels through the interior, then the section closes. | <details><summary>Copy prompt</summary><pre>Create a skill called ariitor-mildlyelsewhere-kit that makes<br>
+cinematic 3D cutaway films entirely in code, for [your channel].<br>
+<br>
+Format: an exterior hero shot of [ship/building/aircraft/other<br>
+large subject], an architectural cross-section that opens, a<br>
+connected camera journey through the interior spaces, then the<br>
+section closes and the film returns to the exterior. Use no AI<br>
+video generator and no paid API; render with code (for example<br>
+three.js/WebGL or Blender Python) and synthesise sound or use<br>
+clearly licensed audio only.<br>
+<br>
+Workflow: ask me for the subject and the interior spaces to<br>
+reveal; never choose the subject for me. Work in phases with an<br>
+approval gate at each phase. Keep one floor grid so floors,<br>
+walls, and the cut edge align in every shot; model rooms as real<br>
+geometry, not flat textures; judge quality from rendered frames,<br>
+not from code.<br>
+<br>
+Guardrails: original fictional designs only; references may teach<br>
+composition, light, and camera work but must never supply<br>
+material, footage, or music.</pre></details> |
+| `ariitor-3d-fern` | Creates a cinematic 3D documentary Short from a story idea, with a timed reveal, editable scene code, and an MP4 export. | <details><summary>Copy prompt</summary><pre>Create a skill called ariitor-3d-fern that creates a cinematic<br>
+3D documentary Short from a story idea for [your channel],<br>
+or remixes an existing code-rendered 3D scene.<br>
+<br>
+Plan the film before coding: a routine action, an interruption,<br>
+a reaction, and a timed reveal, with timings, camera positions,<br>
+and sound cues assigned in advance. Build the setting,<br>
+characters, and props in code (for example three.js/WebGL);<br>
+write a short voiceover that leaves room for the reveal; keep<br>
+the scene editable so colours, exposure, and elements can be<br>
+changed and re-exported as an MP4.<br>
+<br>
+Workflow: confirm the premise with me, build a first version,<br>
+render stills to check framing and light, fix problems, then<br>
+render the narrated final and verify the file plays.<br>
+<br>
+Guardrails: verify historical claims for documentary topics;<br>
+never present a fictional or synthetic scene as footage of a<br>
+real event; use only original or clearly licensed material.</pre></details> |
+| `finn-ends` | Produces animated explainer videos with a one-colour doodle hero in a thick-ink comic world, dry second-person narration, and word-timed jokes. | <details><summary>Copy prompt</summary><pre>Create a skill called finn-ends that makes animated explainer<br>
+videos for [your channel] in a doodle comic style.<br>
+<br>
+Style: a one-colour ball-pen doodle hero representing the viewer<br>
+inside a thick-ink, halftone comic world; dry second-person<br>
+narration; every line staged with its own visual joke; sound<br>
+and mix timed to the spoken words. Every picture is drawn in<br>
+code, so there are no image or video generators and any shot<br>
+can be changed at any time.<br>
+<br>
+Workflow: idea, fact check, script, voice, word timing, shot<br>
+plan, drawing in code, sound, render, and checks. Time every<br>
+action from the spoken word it belongs to, never from a guessed<br>
+timestamp. Draw stills, look at them yourself, and fix problems<br>
+before rendering. Do not give away the answer early in picture,<br>
+voice, or chapter names.<br>
+<br>
+Guardrails: one colour belongs to the hero and nothing else uses<br>
+it; original hero, sentences, and jokes only; numbers checked<br>
+against sources; ask before installing anything or using a<br>
+paid voice, and state the cost first.</pre></details> |
+| `now-you-have-to-do-it` | Produces 45-60 second first-person 3D Shorts in which the viewer must suddenly perform an impossible task, using researched real steps. | <details><summary>Copy prompt</summary><pre>Create a skill called now-you-have-to-do-it that makes viral<br>
+9:16 first-person 3D Shorts for [your channel], in which the<br>
+viewer suddenly has to do something impossible, such as landing<br>
+a plane or sailing a boat alone.<br>
+<br>
+Research the real steps first from reliable sources and drop any<br>
+step you cannot confirm; if the real first step is to call for<br>
+help, say so. Script: 140-180 words, a hook in the first two<br>
+seconds, the obvious guess ruled out, five to seven problem and<br>
+move rounds, one move that backfires in the first half, one<br>
+unusual true detail near the end, and a calm final line.<br>
+<br>
+Look and sound: real 3D rendered in code, first-person hands<br>
+reaching each control as the narrator names it, cuts timed to<br>
+sentences, calm deadpan narration, clear captions, and original<br>
+design with no brands. Show me the script and sample stills and<br>
+wait for my approval before the full render.<br>
+<br>
+Guardrails: free tools only unless I approve a paid service;<br>
+check hands touch controls, nothing clips, and captions never<br>
+cover the hands.</pre></details> |
+| `paper-collage-film` | Produces paper-collage explainer films in real 3D paper, with newsprint cut-outs, torn edges, soft shadows, and a camera that moves through the layers. | <details><summary>Copy prompt</summary><pre>Create a skill called paper-collage-film that makes premium<br>
+paper-collage explainer films for [your channel], in 16:9 or<br>
+9:16, for history, crime, or true-story topics.<br>
+<br>
+Look: real 3D paper rendered in code (for example three.js) -<br>
+halftone newsprint cut-outs with scissor borders, torn edges,<br>
+thickness, curl, and soft shadows; one colour hero against<br>
+black-and-white newsprint; a camera that dives through holes<br>
+and doorways between scenes instead of plain cuts; one-take<br>
+voice-over, paper sounds, and quiet music.<br>
+<br>
+Workflow: choose one visual idea that holds the whole film<br>
+together; fact-check every line and keep single-source claims<br>
+out of the voice-over; show me the script and wait for approval;<br>
+build a short look test first, then the full film; give each<br>
+spoken word its picture on that word.<br>
+<br>
+Guardrails: prefer period photos and front pages from public<br>
+archives and check each licence, crediting where required;<br>
+generate only what archives cannot provide; invented faces must<br>
+belong to nobody; never place a real person somewhere they<br>
+were not.</pre></details> |
+| `ricksclips-style` | Produces vertical cartoon story Shorts with 2D characters acting inside a detailed inked 3D world, in one continuous camera flight. | <details><summary>Copy prompt</summary><pre>Create a skill called ricksclips-style that makes vertical<br>
+cartoon story Shorts for [your channel].<br>
+<br>
+Style: simple 2D cartoon characters acting inside a detailed<br>
+inked 3D world rendered in code (for example three.js in a<br>
+headless browser), one continuous camera flight, narration,<br>
+and captions. Each story has a person, a trick or loophole,<br>
+and a twist: hook, context, escalation, twist, callback, in<br>
+about 145-250 words.<br>
+<br>
+Workflow: write the script, generate a free local voice-over,<br>
+time the captions to the words, plan each shot, render stills<br>
+and check them before the full render, then encode and check<br>
+the finished file. Show me the character design sheet before<br>
+building.<br>
+<br>
+Guardrails: original stories and a new cast for every video;<br>
+copy the style only, never another creator's characters,<br>
+scripts, shots, or channel identity; free tools only unless I<br>
+approve a paid voice and its cost; no publishing without my<br>
+approval.</pre></details> |
+
+| [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | A prompt-to-final-cut workflow for Muse's built-in video generation, with segment stitching for longer pieces and frame-by-frame verification. | `git clone https://github.com/masonmosen/muse-video-prompt-skill.git` |
 
 ### Voice and Audio
 
@@ -136,6 +303,7 @@ The full collection, grouped by category. Descriptions state what each skill doe
 | Skill | Description | Source / Install |
 |---|---|---|
 | [playwright-cli](https://github.com/microsoft/playwright-cli) | Enables an AI assistant to control a browser for website testing and form completion. | `git clone https://github.com/microsoft/playwright-cli.git` |
+| `existing_session_browser_work` | Directs browser work into the signed-in session and page the user already has open, instead of starting a fresh login in a second browser. | <details><summary>Copy prompt</summary><pre>Create a skill called existing-session-browser-work.<br>Rule: work in the signed-in session the user names first.<br>Ask which browser and device holds it only when<br>they have not named one.<br><br>Treat a page or tab the user opened for the task<br>as the working page. Continue in that tab instead of<br>opening a second page for the same site, and say why<br>before opening another one when it is truly needed.<br><br>Check the session you are actually in before reporting<br>a sign-in block. A signed-out browser in one place does<br>not prove the user is signed out on their own device,<br>so name the browser that showed the login page.<br><br>Work one site and one page at a time when the user is<br>watching. Close each page you opened shortly after its<br>work finishes, unless the user asks to keep it open.<br>Leave only the page the user needs to see or act on.<br><br>Hand over user-only steps in place, such as a password<br>they set themselves, a photo or signature upload, or an<br>identity check. Wait on that same page for their signal,<br>then continue there instead of restarting elsewhere.<br><br>If the signed-in session cannot be reached, say so plainly<br>and name the one step that would make it reachable.<br>Do not quietly fall back to a different browser and a<br>fresh login. Record which session completed the work.</pre></details> |
 | [reverse_engineer_anything](https://github.com/morluto/rea) | Reverse-engineers compiled applications (APK, Electron, firmware) to establish how they work. | `git clone https://github.com/morluto/rea.git` |
 | [android-skills](https://github.com/android/skills) | Official Android skills from Google, covering UI, camera, on-device AI, payments, and security. | `git clone https://github.com/android/skills.git` |
 | [security-audit](https://github.com/cloudflare/security-audit-skill) | Configures an AI assistant as a security auditor that verifies each finding before reporting it. | `git clone https://github.com/cloudflare/security-audit-skill.git` |
@@ -215,10 +383,38 @@ audits and playtests, which spend no builder quota.</pre></details> |
 | `copywriting-conversion` | Writes landing-page and pitch copy designed to convert, restricted to verifiable claims. | <details><summary>Copy prompt</summary><pre>Create a skill called copywriting-conversion for landing-page and pitch copy for<br>[your offer/audience]. Structure:<br><br>(1) hook headline — a concrete outcome for a specific audience, no hype words;<br><br>(2) problem, brief agitation, then solution with real proof (demo, sample, true<br>numbers);<br><br>(3) offer clarity — what is included, price/terms I have approved, timeline,<br>guarantee only if true;<br><br>(4) objection-handling FAQ covering price, time, trust and customisation;<br><br>(5) exactly one specific call to action per section. Rules: first person as me<br>in outward copy; honest claims only — evidence over claims, demo work labelled<br>as demo, urgency only when real (no fake scarcity or countdowns); plain words,<br>one idea per line, scannable; match the channel — a DM is not a landing page.</pre></details> |
 | `seo-audit-ai-seo` | Audits a website for search and AI-search issues and returns a prioritised remediation list. | <details><summary>Copy prompt</summary><pre>Create a skill called seo-audit-ai-seo that audits [your website] and returns a<br>fix-first plan, plus readiness to be cited by AI search. Audit in this order:<br><br>(1) indexability — robots.txt, sitemap, canonicals, accidental noindex, HTTPS,<br>status codes;<br><br>(2) on-page — unique title/meta per page, one H1, heading order, alt text,<br>internal links, clean slugs;<br><br>(3) performance — Core Web Vitals, image weight, render-blocking assets, mobile<br>layout;<br><br>(4) structured data — truthful LocalBusiness/FAQ/Product schema, validated;<br><br>(5) local listings — name/address/phone consistency. For AI search: clear<br>factual answers near the top of pages, FAQ sections, cited sources, consistent<br>entity naming across site and profiles. Output: prioritised fixes with impact,<br>effort and the exact change. Never promise rankings or citations; no keyword<br>stuffing, fake reviews or doorway pages.</pre></details> |
 
+| `digital_product_launch` | Launches a digital product with matched tiers and packages, tested functions, an experience-first landing page, and verified checkout routing. | <details><summary>Copy prompt</summary><pre>Create a skill called digital-product-launch for launching<br>
+[your digital product] in a way buyers can trust.<br>
+<br>
+First list every product, tier, and bundle as a matrix:<br>
+each cell names its exact deliverable file, price, and<br>
+checkout link. Give a higher tier a real difference inside<br>
+the deliverable, such as more workspaces or white labelling,<br>
+and drop any tier that differs only in price. Build a<br>
+separate package per product, tier, and bundle, then read<br>
+the matrix back against the built packages and store<br>
+listings cell by cell before publishing.<br>
+<br>
+Test every claimed function in the exact shipped package,<br>
+opened as a buyer opens it, including imports, exports,<br>
+downloads, and edge inputs. Search the package for secrets<br>
+and personal details before uploading, and retest after<br>
+every packaging change. Report what passed, failed, or<br>
+could not be tested.<br>
+<br>
+Build the landing page experience first: what the product<br>
+does before prices, a clear section per product, seller<br>
+details after the FAQ, and any launch offer visible on<br>
+the live page. Map every buy button to its payment<br>
+processor, methods, and currencies, verify platform terms<br>
+and blockers early, and click every button to confirm it<br>
+reaches the right product, tier, and price before launch.</pre></details> |
+
 ### Social Media and Messaging
 
 | Skill | Description | Source / Install |
 |---|---|---|
+| [muse-xkit](https://github.com/Jonnyhlkw/muse-xkit) | Reads X (Twitter) posts, replies, timelines, search results, and trends without an API key or account cookies, through free public channels. | `git clone https://github.com/Jonnyhlkw/muse-xkit.git` |
 | `social_publishing_studio_uploads` | Manages stalled YouTube uploads safely, preventing duplicates and defining next steps. | <details><summary>Copy prompt</summary><pre>Create a skill called social-publishing-studio-uploads for handling<br>browser-based YouTube Studio uploads that stall. Rules: first separate an<br>approval stall (a pending approval card is a wait state, not a failure — report<br>how long it has waited and keep the package untouched) from an upload stall<br>(Select files opens no file picker). On a no-picker stall, reopen the upload<br>page once, then stop — repeated reclicking is not a fix. Before any retry, open<br>the Content tab and search the exact title across published videos and drafts,<br>and report what you found; never transfer the same video twice without that<br>check. If the picker stays broken, hand me a manual-upload package: exact file,<br>title, description, scheduled time and metadata, plus caption character counts<br>with any over-limit amount named.</pre></details> |
 | `social_publishing_approved_format` | Keeps an approved post format as the standing form for an account, with a different design each time and the agreed schedule kept. | <details><summary>Copy prompt</summary><pre>Create a skill called social-publishing-approved-format for publishing<br>on [your account] in an approved standing format.<br><br>Treat a format I approve, such as [approved format, e.g. an animated<br>infographic with a bullet description], as the standing form for that<br>account until I change it. Do not revert to a still image or a paragraph<br>caption because it is faster. Deliver the approved medium itself: an<br>animated post means motion the viewer can see, checked in the exact<br>file, not a static design described as animated. Design each post<br>differently within the format, varying layout, palette and typography,<br>so the series does not read as a template. Write the description as<br>short bullets when that is the approved form.<br><br>Mention live proof only where the technique was actually used, and link<br>the working proof. Read the recent posts on the account before drafting and<br>check topic and design against them; a post that repeats an earlier<br>topic or look needs a new angle I approve, or it does not go out. Hold<br>an approved draft to [agreed schedule]: approval of the design is not<br>approval to post now when a cadence is set or I have said not now.<br>Keep a one-line log per published post with topic, design direction and<br>date, and read it before drafting so duplication is visible.</pre></details> |
 | `verified_delivery_reporting` | Reports an item as posted or sent only after verifying the actual post or record. | <details><summary>Copy prompt</summary><pre>Create a skill called verified-delivery-reporting: never report success from a<br>worker&#x27;s claim or a built file — verify delivery first. Rules: match every<br>batch item to its recipient by a stable name/ID key, never by position, and stop<br>a batch on the first greeting/subject/address mismatch; take recipient addresses<br>from pages opened for that recipient, hold any that look mistyped, never guess a<br>correction, and mark hard bounces as never-contact-again. Before announcing a<br>scheduled post, confirm the schedule is enabled, its next run matches the<br>announced time, the exact file exists where the schedule reads it, and the<br>account&#x27;s latest live post matches the cadence. Update every surface that<br>presents the same state (dashboard, logs, profiles) in the same turn and read<br>them back for stale versions. Report counts that match the authoritative record,<br>naming missing or bounced items before calling anything sent.</pre></details> |
@@ -248,7 +444,7 @@ The following skills are retained for reference. Each has been superseded by a c
 
 ## On the Radar
 
-The following skills appear promising but have not yet been installed or verified in this setup. They are listed for evaluation only and are not part of the count of 71.
+The following skills appear promising but have not yet been installed or verified in this setup. They are listed for evaluation only and are not part of the count of 83.
 
 | Skill | Description | Source / Install |
 |---|---|---|
